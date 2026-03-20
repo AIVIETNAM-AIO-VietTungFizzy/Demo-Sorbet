@@ -1,0 +1,6 @@
+--dir
+.
+--ignore=tmp/
+--ignore=vendor/
+--watchman-path=../watchman/built/bin/watchman
+--suppress-payload-superclass-redefinition-for=RDoc::Markup::Heading
