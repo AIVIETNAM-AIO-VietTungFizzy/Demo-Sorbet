@@ -163,10 +163,6 @@ GEM
       racc (~> 1.4)
     nokogiri (1.19.1-aarch64-linux-musl)
       racc (~> 1.4)
-    nokogiri (1.19.1-arm-linux-gnu)
-      racc (~> 1.4)
-    nokogiri (1.19.1-arm-linux-musl)
-      racc (~> 1.4)
     nokogiri (1.19.1-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.19.1-x86_64-darwin)
@@ -285,15 +281,15 @@ GEM
       rexml (~> 3.2, >= 3.2.5)
       rubyzip (>= 1.2.2, < 4.0)
       websocket (~> 1.0)
-    sorbet (0.6.13043)
-      sorbet-static (= 0.6.13043)
-    sorbet-runtime (0.6.13043)
-    sorbet-static (0.6.13043-aarch64-linux)
-    sorbet-static (0.6.13043-universal-darwin)
-    sorbet-static (0.6.13043-x86_64-linux)
-    sorbet-static-and-runtime (0.6.13043)
-      sorbet (= 0.6.13043)
-      sorbet-runtime (= 0.6.13043)
+    sorbet (0.6.13055)
+      sorbet-static (= 0.6.13055)
+    sorbet-runtime (0.6.13055)
+    sorbet-static (0.6.13055-aarch64-linux)
+    sorbet-static (0.6.13055-universal-darwin)
+    sorbet-static (0.6.13055-x86_64-linux)
+    sorbet-static-and-runtime (0.6.13055)
+      sorbet (= 0.6.13055)
+      sorbet-runtime (= 0.6.13055)
     spoom (1.7.11)
       erubi (>= 1.10.0)
       prism (>= 0.28.0)
@@ -312,8 +308,6 @@ GEM
       sprockets (>= 3.0.0)
     sqlite3 (2.9.2-aarch64-linux-gnu)
     sqlite3 (2.9.2-aarch64-linux-musl)
-    sqlite3 (2.9.2-arm-linux-gnu)
-    sqlite3 (2.9.2-arm-linux-musl)
     sqlite3 (2.9.2-arm64-darwin)
     sqlite3 (2.9.2-x86_64-darwin)
     sqlite3 (2.9.2-x86_64-linux-gnu)
@@ -366,8 +360,6 @@ GEM
 PLATFORMS
   aarch64-linux-gnu
   aarch64-linux-musl
-  arm-linux-gnu
-  arm-linux-musl
   arm64-darwin
   x86_64-darwin
   x86_64-linux
